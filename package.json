@@ -1,0 +1,19 @@
+{
+  "name": "hh-homework-ts-2",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "ts-check": "tsc --noEmit",
+    "build": "tsc --outDir ./dist",
+    "dev": "node src/index.ts",
+    "postinstall": "echo 'npx tsc --noEmit' > .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit"
+  },
+  "dependencies": {
+    "typescript": "^5.9.3"
+  }
+}
